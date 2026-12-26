@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GripLife AI Sense｜智慧醫療與產業應用 互動式投資提案</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="top-nav">
+    <a class="brand-link" href="#sec-cover">
+      <span class="brand-dot"></span>
+      <span>GripLife AI Sense</span>
+    </a>
+    <nav class="nav-links" aria-label="章節導覽">
+      <a href="#sec-01">01 需求</a>
+      <a href="#sec-02">02 產品</a>
+      <a href="#sec-03">03 行為與App</a>
+      <a href="#sec-04">04 定位與資料</a>
+      <a href="#sec-05">05 智慧治理</a>
+      <a href="#sec-06">06 商模與財務</a>
+      <a href="#sec-07">07 評估與風險</a>
+      <a href="#sec-08">08 合作與來源</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-outline btn-sm" id="btnOpenIndex" type="button">36 頁對照索引</button>
+      <button class="btn btn-primary btn-sm" id="btnToggleDeck" type="button">▶ 簡報模式</button>
+    </div>
+  </header>
+  <div class="scroll-progress"><div class="scroll-progress-bar" id="scrollProgress"></div></div>
+
+  <!-- ==================== COVER (SLIDE 01) ==================== -->
+  <section id="sec-cover" class="hero deck-slide" data-deck-title="封面｜GripLife AI Sense">
+    <div class="hero-left">
+      <div class="hero-accent"></div>
+      <div class="hero-kicker">智慧醫療與產業應用　期末投資提案</div>
+      <h1>GripLife<br />AI Sense</h1>
+      <p class="hero-subtitle">中風出院後，<br />在家也能好好練手</p>
+      <div class="hero-team">陳怡萍・楊雨璇・陳羿璇・曾湘畇・陳㻰玫</div>
+      <div class="hero-date">2026 年 12 月　產品研發與合作構想（完整互動版・整合原 36 頁簡報）</div>
+      <div class="hero-cta-group">
+        <a href="#sec-01" class="btn btn-amber">開始探索提案 ↓</a>
+        <a href="#sec-app-sim" class="btn btn-primary">體驗互動 App 模擬器</a>
+        <a href="#sec-06" class="btn btn-outline" style="background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.28);">財務與回本試算</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="assets/image1.jpeg" alt="GripLife AI Sense 居家手部復健情境概念圖" />
+      <div class="hero-badge">
+        <strong>概念構想・尚未上市</strong>
+        支援 5 國語音提示・3 種生活模組・AI 趨勢治理
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 01 需求與商品 (SLIDES 02–04) ==================== -->
+  <section id="sec-01" class="chapter-band deck-slide" data-deck-title="01 需求與商品（痛點、市場、本院情境）">
+    <div class="section-wrap">
+      <!-- Slide 02 -->
+      <div id="slide-02">
+        <div class="slide-tag">01 需求與商品 <span class="slide-pill">Slide 02</span></div>
+        <h2 class="section-title">她只是想自己轉開醬油瓶</h2>
+        <p class="section-lead">出院後真正困難的是，如何把專業指導延續到每天的生活。點擊下方角色卡片查看三方痛點與回應。</p>
+
+        <div class="story-split">
+          <div class="photo-frame">
+            <img src="assets/image2.jpeg" alt="長者使用 GripLife 智慧握把概念示意" />
+          </div>
+          <div class="persona-stack" id="personaStack">
+            <button type="button" class="persona-card active" data-persona="patient">
+              <div class="persona-role"><span>👤 病人</span><span class="slide-pill">點擊切換</span></div>
+              <div>一個人練，不知道力道對不對。</div>
+              <div class="persona-response"><strong>GripLife 回應：</strong>透過生活化模組、五語語音即時回饋與不適即停規則，讓每日練習有安全依據。</div>
+            </button>
+            <button type="button" class="persona-card" data-persona="family">
+              <div class="persona-role"><span>👨‍👩‍👧 家人</span><span class="slide-pill">點擊切換</span></div>
+              <div>想協助，卻不知道怎麼做。</div>
+              <div class="persona-response"><strong>GripLife 回應：</strong>經同意後於家屬端查看每週成果，以暖心按鈕代替反覆督促，減少照護摩擦。</div>
+            </button>
+            <button type="button" class="persona-card" data-persona="therapist">
+              <div class="persona-role"><span>🩺 治療師</span><span class="slide-pill">點擊切換</span></div>
+              <div>只靠口頭回報，難以掌握居家練習。</div>
+              <div class="persona-response"><strong>GripLife 回應：</strong>自動記錄力道、角度、次數與時間戳，提供週摘要與例外標記，將人力集中在需介入個案。</div>
+            </button>
+          </div>
+        </div>
+        <p class="footnote">情境故事為示意，非真實病人訪談。圖片為概念示意。</p>
+      </div>
+
+      <!-- Slide 03 -->
+      <div id="slide-03" class="sub-block">
+        <div class="slide-tag">01 需求與商品 <span class="slide-pill">Slide 03</span></div>
+        <h2 class="section-title">中風居家復健有待解決的照護需求</h2>
+        <p class="section-lead">目標市場是有手部復健需求、且由治療師確認適用的居家使用者</p>
+
+        <div class="grid-2">
+          <div class="card card-mint">
+            <div class="kpi-label">每年新增中風失能（原提案引述）</div>
+            <div class="kpi-value">約 1.7 萬人</div>
+            <p class="muted" style="margin:0;">非全部個案均適合 GripLife</p>
+          </div>
+          <div class="card card-mint">
+            <div class="kpi-label">2024–2030 年累積推估（原提案引述）</div>
+            <div class="kpi-value">近 12 萬人</div>
+            <p class="muted" style="margin:0;">為原提案推估，不代表需求或銷量</p>
+          </div>
+          <div class="card">
+            <h3>優先客群</h3>
+            <p style="margin:0;">出院後有手部任務訓練需求、願意使用手機 App，並能接受專業追蹤的家庭。</p>
+          </div>
+          <div class="card card-mint">
+            <h3>通路與政策機會</h3>
+            <p style="margin:0;">復健科、日照、輔具與經銷通路可作為合作入口。長照智慧科技輔具資格須另行確認，不預設給付。</p>
+          </div>
+        </div>
+        <p class="footnote">來源：原投資提案引述聯合報 2026/10/28 與衛福部 2026/7/1；未重新查核，非可服務市場規模。</p>
+      </div>
+
+      <!-- Slide 04 -->
+      <div id="slide-04" class="sub-block">
+        <div class="slide-tag">01 需求與商品 <span class="slide-pill">Slide 04・互動收案漏斗</span></div>
+        <h2 class="section-title">本院情境：出院後，練習就斷了線</h2>
+        <p class="section-lead">以一家區域教學醫院為例（提案情境假設）。可拖動下方滑桿模擬不同出院量下的試辦收案速度。</p>
+
+        <div class="grid-3">
+          <div class="card card-mint">
+            <div class="kpi-label">醫院層級</div>
+            <div class="kpi-value" style="font-size:1.7rem;">區域教學醫院</div>
+            <div class="muted">設有腦中風中心與復健科</div>
+          </div>
+          <div class="card card-mint">
+            <div class="kpi-label">復健科規模</div>
+            <div class="kpi-value" style="font-size:1.7rem;">約 25 人</div>
+            <div class="muted">醫師約 5 位・治療師約 20 位</div>
+          </div>
+          <div class="card card-mint">
+            <div class="kpi-label">中風收案量</div>
+            <div class="kpi-value" style="font-size:1.7rem;" id="funnelAnnualText">每年約 600 人</div>
+            <div class="muted" id="funnelMonthlyText">每月約 50 人出院</div>
+          </div>
+        </div>
+
+        <div class="funnel-controls">
+          <div class="slider-group">
+            <label for="sliderDischarges">每月中風出院人數 <strong id="valDischarges">50 人</strong></label>
+            <input type="range" id="sliderDischarges" min="20" max="100" step="5" value="50" />
+          </div>
+          <div class="slider-group">
+            <label for="sliderConsent">符合條件後同意參加率 <strong id="valConsent">50%</strong></label>
+            <input type="range" id="sliderConsent" min="20" max="80" step="5" value="50" />
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div class="card card-amber" style="padding:10px 16px;">
+              <div style="font-size:0.78rem;font-weight:700;">收滿 20 位試辦病人預估</div>
+              <strong id="valRecruitMonths" style="font-size:1.1rem;color:var(--navy-900);">約 3 個月收案（全程約 9 個月）</strong>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="btnResetFunnel">重設提案預設</button>
+          </div>
+        </div>
+
+        <div class="grid-4">
+          <div class="card">
+            <div class="kpi-value" id="fStep1">50 人</div>
+            <div class="muted">每月中風出院</div>
+            <div class="funnel-bar-track"><div class="funnel-bar-fill" style="width:100%;"></div></div>
+          </div>
+          <div class="card">
+            <div class="kpi-value" id="fStep2">25 人</div>
+            <div class="muted">手部功能受限（約 50%）</div>
+            <div class="funnel-bar-track"><div class="funnel-bar-fill" id="fBar2" style="width:50%;"></div></div>
+          </div>
+          <div class="card">
+            <div class="kpi-value" id="fStep3">15 人</div>
+            <div class="muted">返家且符合條件（約 60%）</div>
+            <div class="funnel-bar-track"><div class="funnel-bar-fill" id="fBar3" style="width:30%;"></div></div>
+          </div>
+          <div class="card card-navy">
+            <div class="kpi-value" id="fStep4">約 7 人</div>
+            <div class="muted" id="fStep4Sub">同意參加（約 50%）</div>
+            <div class="funnel-bar-track" style="background:rgba(255,255,255,0.16);"><div class="funnel-bar-fill" id="fBar4" style="width:15%;background:var(--amber-500);"></div></div>
+          </div>
+        </div>
+
+        <div class="card card-mint" style="margin-top:20px;padding:16px 22px;">
+          <strong style="color:var(--teal-700);">要解決的問題：出院後缺少客觀紀錄與回饋，治療師只能靠口頭描述。</strong>
+        </div>
+        <p class="footnote">以上為情境假設，非院內實際統計；送審前以院內資料取代。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 02 產品與體驗 (SLIDES 05–06) ==================== -->
+  <section id="sec-02" class="chapter-band alt deck-slide" data-deck-title="02 產品與體驗（模組握把與概念影片）">
+    <div class="section-wrap">
+      <!-- Slide 05 -->
+      <div id="slide-05">
+        <div class="slide-tag">02 產品與體驗 <span class="slide-pill">Slide 05・互動模組解析</span></div>
+        <h2 class="section-title">一支智慧握把，練習三種生活動作</h2>
+        <p class="section-lead">共用感測主機搭配快拆生活模組，手機 App 藍牙連線；不包含平板。點選右側模組檢視感測規格與訓練任務。</p>
+
+        <div class="story-split">
+          <div class="photo-frame module-photo-frame">
+            <img id="modulePhoto" src="assets/image3.jpeg" alt="GripLife 共用感測主機裝載捏握模組概念圖" />
+            <div class="module-photo-badge" id="modulePhotoBadge">目前顯示：捏握模組</div>
+          </div>
+          <div>
+            <div class="module-tabs" id="moduleTabs">
+              <button type="button" class="module-btn active" data-mod="pinch">
+                <strong>🤏 捏握模組</strong>
+                <span class="muted">控制力道及持續時間，練習拿取。</span>
+              </button>
+              <button type="button" class="module-btn" data-mod="rotate">
+                <strong>🔄 旋轉模組</strong>
+                <span class="muted">量測扭力與角度，模擬開瓶蓋。</span>
+              </button>
+              <button type="button" class="module-btn" data-mod="utensil">
+                <strong>🥄 餐具模組</strong>
+                <span class="muted">感測握力、姿態，模擬空匙練習。</span>
+              </button>
+              <button type="button" class="module-btn" data-mod="ppg">
+                <strong>❤️ 心率與五語</strong>
+                <span class="muted">組間靜止量測；語音提示及低電量提醒。</span>
+              </button>
+            </div>
+            <div class="module-detail-box" id="moduleDetailBox">
+              <h4>捏握模組（標準款即標配）</h4>
+              <p style="margin:0;color:#d8ece8;">對應拿取杯子、扣鈕扣與抓握物品等基礎生活動作，透過握力感測器量化施力大小（N）與維持秒數，協助病人建立穩定抓握控制。</p>
+              <div class="module-chips">
+                <span class="chip">量測：握力 / 持續時間</span>
+                <span class="chip">機構物料估算：NT$ 350</span>
+                <span class="chip">適用：標準 / 進階 / 旗艦</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="footnote">概念圖為 AI 生成，非實物；PPG 僅在靜止、訊號有效時顯示心率趨勢，不作診斷或急救用途。</p>
+      </div>
+
+      <!-- Slide 06 -->
+      <div id="slide-06" class="sub-block">
+        <div class="slide-tag">02 產品與體驗 <span class="slide-pill">Slide 06・內嵌概念影片</span></div>
+        <h2 class="section-title">看 GripLife 如何使用</h2>
+        <p class="section-lead">直接點擊下方播放器觀看原簡報內嵌之 GripLife 概念展示影片。</p>
+
+        <div class="video-shell">
+          <video controls preload="metadata" poster="assets/image4.png">
+            <source src="assets/media1.mp4" type="video/mp4" />
+            您的瀏覽器不支援 HTML5 影片播放，請開啟 assets/media1.mp4。
+          </video>
+        </div>
+        <p class="footnote">影片為概念展示，內容非實測與療效證據。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 03 臨床導入與行為經濟學 (SLIDES 07–10) ==================== -->
+  <section id="sec-03" class="chapter-band deck-slide" data-deck-title="03 臨床導入、14天趨勢與互動 App 模擬器">
+    <div class="section-wrap">
+      <!-- Slide 07 -->
+      <div id="slide-07">
+        <div class="slide-tag">03 臨床導入與行為經濟學 <span class="slide-pill">Slide 07</span></div>
+        <h2 class="section-title">從流程改善到科技技術使用</h2>
+        <p class="section-lead">從院內復健到居家練習、回診追蹤，三個階段的資訊連結</p>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>1. 院內復健</h3>
+            <p style="margin:0 0 6px;">專業評估與指導</p>
+            <p class="muted" style="margin:0;">限制：服務時間及量能有限</p>
+          </div>
+          <div class="card card-mint">
+            <h3>2. 居家練習</h3>
+            <p style="margin:0 0 6px;">持續反覆練習</p>
+            <p class="muted" style="margin:0;">痛點：缺乏連續客觀紀錄</p>
+          </div>
+          <div class="card">
+            <h3>3. 回診追蹤</h3>
+            <p style="margin:0 0 6px;">依賴病人與家屬口頭回報</p>
+            <p class="muted" style="margin:0;">痛點：難回溯每日表現</p>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top:20px;">
+          <div class="card">
+            <h3>流程改善（先優化照護流程）</h3>
+            <p style="margin:0;">衛教、共同目標、電話追蹤 → 改善參與與照護流程。</p>
+          </div>
+          <div class="card card-mint">
+            <h3>感測的附加價值</h3>
+            <p style="margin:0;">自動記錄力道、時間與頻率 → 提供可回溯的個人化資料。</p>
+          </div>
+        </div>
+        <div class="card card-navy" style="margin-top:16px;padding:16px 22px;">
+          <strong style="color:var(--amber-500);">為何要 AI：</strong>固定規則只抓單次超標；AI 從長期趨勢找出需重評者（須驗證有效才啟用）。
+        </div>
+      </div>
+
+      <!-- Slide 08 -->
+      <div id="slide-08" class="sub-block">
+        <div class="slide-tag">03 臨床導入與行為經濟學 <span class="slide-pill">Slide 08・互動趨勢圖</span></div>
+        <h2 class="section-title">從長期記錄找出值得關注的時間區段</h2>
+        <p class="section-lead">同一模組、任務及量測條件下，14 天每日平均出力（N）；假想數據。點擊圖上各日期點可檢視單日模擬紀錄。</p>
+
+        <div class="story-split" style="grid-template-columns:1.45fr 1fr;">
+          <div class="chart-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px;">
+              <strong>14 天每日平均出力趨勢（N）</strong>
+              <span class="slide-pill" id="trendSelectedLabel">已選取：12/8–12/10 偏低區段</span>
+            </div>
+            <svg id="trendChartSvg" class="chart-svg" viewBox="0 0 680 310" role="img" aria-label="14天每日平均出力趨勢圖"></svg>
+          </div>
+          <div class="card card-mint" id="trendInsightCard">
+            <div class="slide-pill" style="margin-bottom:8px;">假想數據・治療師檢視面板</div>
+            <h3 id="trendCardTitle">12/8–12/10 出力偏低</h3>
+            <div id="trendCardBody">
+              <p><strong>值得回溯：</strong>對照藥物調整、睡眠不足、疼痛及身體不適、特殊事件。</p>
+              <p><strong>確認訓練條件：</strong>任務或設備模組有無改變。</p>
+              <p style="margin-bottom:0;"><strong>人工覆核：</strong>治療師了解可能因素再決定重新評估、調整目標設定。</p>
+            </div>
+          </div>
+        </div>
+        <p class="footnote">力道不等於整體功能，不能直接判斷疲勞、代償或任務完成。由治療師人工覆核。</p>
+      </div>
+
+      <!-- Slide 09 -->
+      <div id="slide-09" class="sub-block">
+        <div class="slide-tag">03 臨床導入與行為經濟學 <span class="slide-pill">Slide 09</span></div>
+        <h2 class="section-title">知道復健重要，為什麼還是常常做不到？</h2>
+        <p class="section-lead">將常見行為障礙轉成可選擇、可衡量的產品功能</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:20%;">行為機制</th>
+                <th style="width:38%;">日常障礙</th>
+                <th style="width:42%;">助推式設計（Nudge）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>現在偏誤</strong></td>
+                <td>立即的疲倦比未來收益更鮮明</td>
+                <td>每次完成即回饋，呈現小進步</td>
+              </tr>
+              <tr>
+                <td><strong>選擇摩擦</strong></td>
+                <td>設定、操作與記錄太繁瑣</td>
+                <td>一鍵開始，預選語言與模組</td>
+              </tr>
+              <tr>
+                <td><strong>計畫與實踐落差</strong></td>
+                <td>想練但容易被日常打斷</td>
+                <td>共同約定時段，可延後提醒</td>
+              </tr>
+              <tr>
+                <td><strong>社會支持</strong></td>
+                <td>孤單或家屬反覆督促</td>
+                <td>取得同意後分享週成果與鼓勵</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="footnote">設計參考：Patel et al. (2019), STEP UP RCT；實施意圖系統性回顧，PMID 31923898。非本產品成效。</p>
+      </div>
+
+      <!-- Slide 10: Interactive App Simulator -->
+      <div id="sec-app-sim" class="sub-block">
+        <div class="slide-tag">03 臨床導入與行為經濟學 <span class="slide-pill">Slide 10・可操作 App 模擬器</span></div>
+        <h2 class="section-title">讓病人每一天都更容易開始</h2>
+        <p class="section-lead">互動示意：事先約定、即時回饋、目標進度及社會支持。可直接在左側手機畫面點擊操作，或切換檢視原始四步驟設計圖。</p>
+
+        <div class="tab-bar" data-tab-group="appView">
+          <button type="button" class="tab-btn active" data-tab="app-live">📱 即時互動模擬器（可操作）</button>
+          <button type="button" class="tab-btn" data-tab="app-orig">🖼️ 原簡報四步驟介面總覽</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-app-live">
+          <div class="app-sim-layout">
+            <!-- Phone Hardware Frame -->
+            <div class="phone-bezel">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div>
+                  <div class="phone-step-tabs" id="phoneStepTabs">
+                    <button type="button" class="phone-step-btn active" data-step="0">1. 語言</button>
+                    <button type="button" class="phone-step-btn" data-step="1">2. 練習前</button>
+                    <button type="button" class="phone-step-btn" data-step="2">3. 練習中</button>
+                    <button type="button" class="phone-step-btn" data-step="3">4. 家屬端</button>
+                  </div>
+                  <div id="phoneScreenContent"></div>
+                </div>
+                <div id="phoneToastArea"></div>
+              </div>
+            </div>
+
+            <!-- Companion Guide -->
+            <div class="grid-2">
+              <div class="card card-mint">
+                <h3>1. 選擇語言（五語支援）</h3>
+                <p class="muted">國語、台語、英語、越南語、印尼語即時切換，並支援語音開關與圖文同步顯示，友善長輩與外籍看護。</p>
+                <button type="button" class="btn btn-outline btn-sm" onclick="setAppStep(0)">切到此步驟</button>
+              </div>
+              <div class="card">
+                <h3>2. 練習前（一鍵降低摩擦）</h3>
+                <p class="muted">約好早餐後或晚餐後，提醒可延後也可關掉；提供「開始練習」、「量心率（靜止趨勢）」與「我不舒服」即時保護。</p>
+                <button type="button" class="btn btn-outline btn-sm" onclick="setAppStep(1)">切到此步驟</button>
+              </div>
+              <div class="card">
+                <h3>3. 練習中（安全優先・不扣分）</h3>
+                <p class="muted">即時回饋每回合進度；若感到疲累或不適可隨時停止，「休息是對的，提早結束不會扣分」。</p>
+                <button type="button" class="btn btn-outline btn-sm" onclick="setAppStep(2)">切到此步驟</button>
+              </div>
+              <div class="card card-amber">
+                <h3>4. 練習後（家屬正向支持）</h3>
+                <p class="muted">女兒的手機看到「媽媽這週練了 6 天」，可一鍵傳送「媽，今天很棒！」、「週末一起煮湯」、「慢慢來，不急」。</p>
+                <button type="button" class="btn btn-outline btn-sm" onclick="setAppStep(3)">切到此步驟</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-app-orig">
+          <div class="mockup-strip">
+            <div class="mockup-item card">
+              <img src="assets/image5.png" alt="步驟一 選擇語言" />
+              <strong>選擇語言</strong>
+              <div class="muted">國、台、英、越、印尼語</div>
+            </div>
+            <div class="mockup-item card">
+              <img src="assets/image6.png" alt="步驟二 練習前" />
+              <strong>練習前</strong>
+              <div class="muted">約好早餐後，一鍵開始</div>
+            </div>
+            <div class="mockup-item card">
+              <img src="assets/image7.png" alt="步驟三 練習中" />
+              <strong>練習中</strong>
+              <div class="muted">即時回饋，依規則提示休息</div>
+            </div>
+            <div class="mockup-item card">
+              <img src="assets/image8.png" alt="步驟四 練習後" />
+              <strong>練習後</strong>
+              <div class="muted">本週成果、家人鼓勵</div>
+            </div>
+          </div>
+        </div>
+        <p class="footnote">可更改時段、關閉提醒、不分享；不適與安全停止優先。App 圖與模擬器為概念示意。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 04 智慧醫療與市場定位 (SLIDES 11–12) ==================== -->
+  <section id="sec-04" class="chapter-band alt deck-slide" data-deck-title="04 市場定位與安全資料流架構">
+    <div class="section-wrap">
+      <!-- Slide 11 -->
+      <div id="slide-11">
+        <div class="slide-tag">04 智慧醫療與市場定位 <span class="slide-pill">Slide 11</span></div>
+        <h2 class="section-title">以生活模組與在地語言做出產品差異</h2>
+        <p class="section-lead">競品已有居家與院內數位復健應用；GripLife 聚焦出院後的生活任務</p>
+
+        <div class="table-wrap comp-table-wrap">
+          <table class="comp-table">
+            <thead>
+              <tr>
+                <th style="width:16%;">比較項目</th>
+                <th class="comp-col-muted" style="width:24%;">GripAble</th>
+                <th class="comp-col-muted" style="width:24%;">Neofect 智慧手套</th>
+                <th class="comp-col-griplife-head" style="width:36%;">
+                  <span class="griplife-head-badge">★ 本案差異化定位</span>
+                  <div class="griplife-head-title">GripLife 構想</div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>產品形式</strong></td>
+                <td class="comp-col-muted">握把＋App 遊戲</td>
+                <td class="comp-col-muted">感測手套＋復健遊戲</td>
+                <td class="comp-col-griplife">
+                  <div class="gl-cell-inner">
+                    <span class="gl-check">✓</span>
+                    <div>
+                      <strong>握把＋生活模組＋App</strong>
+                      <span class="gl-pill">模組化快拆</span>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>居家訓練</strong></td>
+                <td class="comp-col-muted">遊戲化練習</td>
+                <td class="comp-col-muted">感測與復健遊戲</td>
+                <td class="comp-col-griplife">
+                  <div class="gl-cell-inner">
+                    <span class="gl-check">✓</span>
+                    <div>
+                      <strong>捏握、旋轉、餐具任務</strong>
+                      <span class="gl-pill">貼近日常動作</span>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>照護連結</strong></td>
+                <td class="comp-col-muted">具數位紀錄應用</td>
+                <td class="comp-col-muted">具院內／居家應用</td>
+                <td class="comp-col-griplife">
+                  <div class="gl-cell-inner">
+                    <span class="gl-check">✓</span>
+                    <div>
+                      <strong>五語提示、週報、治療師覆核</strong>
+                      <span class="gl-pill gl-pill-amber">在地五語＋醫病閉環</span>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>商業方向</strong></td>
+                <td class="comp-col-muted">現有市場商品</td>
+                <td class="comp-col-muted">現有市場商品</td>
+                <td class="comp-col-griplife comp-col-griplife-last">
+                  <div class="gl-cell-inner">
+                    <span class="gl-check">✓</span>
+                    <div>
+                      <strong>經銷與訂閱（待驗證）</strong>
+                      <span class="gl-pill">硬體首購＋數據服務</span>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="footnote">來源：GripAble、Neofect 公開資料。GripLife 尚未上市；不宣稱優於競品。</p>
+      </div>
+
+      <!-- Slide 12 -->
+      <div id="slide-12" class="sub-block">
+        <div class="slide-tag">04 智慧醫療與市場定位 <span class="slide-pill">Slide 12・互動資料架構</span></div>
+        <h2 class="section-title">資料如何安全地成為治療師的決策依據</h2>
+        <p class="section-lead">感測、固定規則與候選 AI 分開，AI 僅建議是否需要重評。點擊下方資料節點查看保護措施。</p>
+
+        <div class="pipeline" id="dataPipeline">
+          <div class="pipe-step active" data-pipe="0">
+            <div class="slide-pill">Stage 1</div>
+            <h3 style="margin:8px 0 4px;color:var(--teal-700);">握把</h3>
+            <div class="muted">力道、角度、PPG 訊號</div>
+          </div>
+          <div class="pipe-step" data-pipe="1">
+            <div class="slide-pill">Stage 2</div>
+            <h3 style="margin:8px 0 4px;color:var(--teal-700);">手機 App</h3>
+            <div class="muted">BLE 加密、離線暫存</div>
+          </div>
+          <div class="pipe-step" data-pipe="2">
+            <div class="slide-pill">Stage 3</div>
+            <h3 style="margin:8px 0 4px;color:var(--teal-700);">院內端</h3>
+            <div class="muted">假名 ID、原始與摘要分存</div>
+          </div>
+          <div class="pipe-step dark-step" data-pipe="3">
+            <div class="slide-pill" style="background:rgba(255,255,255,0.16);color:#fff;">Stage 4</div>
+            <h3 style="margin:8px 0 4px;color:#fff;">治療師</h3>
+            <div style="color:#c1dce1;font-size:0.9rem;">週摘要、人工覆核</div>
+          </div>
+        </div>
+
+        <div class="card card-amber" id="pipeDetailBox" style="margin-bottom:20px;padding:16px 20px;">
+          <strong>Stage 1（握把端感測）：</strong>僅採集復健所需之力道、角度與組間靜止 PPG 訊號，搭配模組鎖定與校正檢查，不可靠訊號直接排除。
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>1. 品質檢查</h3>
+            <p class="muted" style="margin:0;">校正、模組鎖定與訊號有效性；不可靠的資料不使用。</p>
+          </div>
+          <div class="card">
+            <h3>2. 固定規則</h3>
+            <p class="muted" style="margin:0;">治療師核准門檻、低電量及五語安全提示；不適即停止。</p>
+          </div>
+          <div class="card card-mint">
+            <h3>3. 候選 AI</h3>
+            <p class="muted" style="margin:0;">以個人趨勢辨識需重評個案，先採影子模式，任何調整由治療師核准。</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px;">
+          <div class="grid-3">
+            <div>
+              <strong>標註定義</strong>
+              <p class="muted" style="margin:4px 0 0;">「需重評」由兩位治療師依功能量表、疼痛與練習紀錄判定，不一致時討論定案。</p>
+            </div>
+            <div>
+              <strong>資料標準</strong>
+              <p class="muted" style="margin:4px 0 0;">紀錄單位、模組、任務與時間戳；院內介接規劃採 <strong>HL7 FHIR</strong>。</p>
+            </div>
+            <div>
+              <strong>法律基礎</strong>
+              <p class="muted" style="margin:4px 0 0;">個人資料保護法第 6 條（醫療資料須書面同意）；人體研究法（倫理審查）。</p>
+            </div>
+          </div>
+        </div>
+        <p class="footnote">資料只收集照護所需；假名化、加密、權限、稽核。法規分類與研究倫理須經確認。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 05 智慧治理 (SLIDES 13–14) ==================== -->
+  <section id="sec-05" class="chapter-band deck-slide" data-deck-title="05 智慧治理中心與 AI 決策黑盒子">
+    <div class="section-wrap">
+      <!-- Slide 13 -->
+      <div id="slide-13">
+        <div class="slide-tag">05 智慧治理 <span class="slide-pill">Slide 13・互動風險燈號模擬</span></div>
+        <h2 class="section-title">智慧治理中心讓居家復健異常有人接手</h2>
+        <p class="section-lead">GripLife AI Governance Center：三層監督與紅黃綠燈分級轉交（下方 KPI 數字為情境模擬，非實際成果）。</p>
+
+        <div class="grid-4" style="margin-bottom:24px;">
+          <div class="card card-navy" style="text-align:center;">
+            <div class="kpi-value">20 人</div>
+            <div class="kpi-label">納管病人（模擬）</div>
+          </div>
+          <div class="card card-mint" style="text-align:center;">
+            <div class="kpi-value">96%</div>
+            <div class="kpi-label">AI 建議一致率</div>
+          </div>
+          <div class="card card-mint" style="text-align:center;">
+            <div class="kpi-value">3 件</div>
+            <div class="kpi-label">待人工覆核</div>
+          </div>
+          <div class="card card-mint" style="text-align:center;">
+            <div class="kpi-value">0 件</div>
+            <div class="kpi-label">重大未處理事件</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>監督：三層治理</h3>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px;">
+              <div style="display:flex;border:1px solid var(--border);border-radius:10px;overflow:hidden;">
+                <div style="background:var(--navy-900);color:#fff;padding:12px 16px;font-weight:800;min-width:110px;">系統監督</div>
+                <div style="padding:12px 16px;">感測品質檢查、依核准規則回饋</div>
+              </div>
+              <div style="display:flex;border:1px solid var(--border);border-radius:10px;overflow:hidden;">
+                <div style="background:var(--navy-900);color:#fff;padding:12px 16px;font-weight:800;min-width:110px;">專業監督</div>
+                <div style="padding:12px 16px;">治療師覆核異常、核准訓練調整</div>
+              </div>
+              <div style="display:flex;border:1px solid var(--border);border-radius:10px;overflow:hidden;">
+                <div style="background:var(--navy-900);color:#fff;padding:12px 16px;font-weight:800;min-width:110px;">機構監督</div>
+                <div style="padding:12px 16px;">每月檢討風險、審查 AI 版本</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>升級轉交：點擊模擬風險分級</h3>
+            <div id="trafficLightGroup" style="margin-top:12px;">
+              <button type="button" class="light-btn light-green active" data-light="green">
+                <strong>🟢 綠燈・正常運作</strong>
+                <div style="font-size:0.86rem;">固定規則回饋，照常紀錄</div>
+              </button>
+              <button type="button" class="light-btn light-yellow" data-light="yellow">
+                <strong>🟡 黃燈・專業介入</strong>
+                <div style="font-size:0.86rem;">AI 標記重評，1 個工作天內聯繫；逾時轉組長</div>
+              </button>
+              <button type="button" class="light-btn light-red" data-light="red">
+                <strong>🔴 紅燈・安全鎖定</strong>
+                <div style="font-size:0.86rem;">立即停止相關功能，啟動院方應變通報</div>
+              </button>
+            </div>
+            <div class="app-toast" id="lightSimOutput">
+              <strong>系統狀態：正常監控中</strong> — 依治療師預先核准之固定規則運作，每日練習摘要自動歸檔。
+            </div>
+          </div>
+        </div>
+        <div class="card" style="margin-top:16px;background:var(--teal-600);color:#fff;text-align:center;padding:14px;">
+          <strong>例外管理：將專業人力集中於需介入的個案，事件追蹤至結案</strong>
+        </div>
+      </div>
+
+      <!-- Slide 14 -->
+      <div id="slide-14" class="sub-block">
+        <div class="slide-tag">05 智慧治理 <span class="slide-pill">Slide 14</span></div>
+        <h2 class="section-title">AI 決策可追溯，院方保有最終控制權</h2>
+        <p class="section-lead">GripLife AI Decision Black Box：完整紀錄與跨部門責任治理</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>記錄留存：AI 決策黑盒子</h3>
+            <div class="muted" style="margin-bottom:12px;">案例 GL-001（虛構情境）— 完整稽核鏈</div>
+            <div class="table-wrap">
+              <table>
+                <tbody>
+                  <tr class="highlight-row"><td style="width:28%;">原始資料</td><td>連續三日出力與完成率下降</td></tr>
+                  <tr><td><strong>AI 建議</strong></td><td>標記需重評，保存原因及版本</td></tr>
+                  <tr class="highlight-row"><td>人工覆核</td><td>聯繫病人，確認練習與身體狀況</td></tr>
+                  <tr><td><strong>最終處置</strong></td><td>治療師核准新計畫</td></tr>
+                  <tr class="highlight-row"><td>事件結案</td><td>保留原始紀錄、修正、操作者及時間</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>由誰負責：責任分工與停用權</h3>
+            <div class="muted" style="margin-bottom:12px;">跨部門明確權責與院方最終停用決策</div>
+            <div class="table-wrap">
+              <table>
+                <tbody>
+                  <tr class="highlight-row"><td style="width:36%;">院方治理委員會</td><td>投資、版本核准及停用決策</td></tr>
+                  <tr><td><strong>復健科／治療師</strong></td><td>臨床安全、接案及覆核</td></tr>
+                  <tr class="highlight-row"><td>資訊室／生醫</td><td>資料安全、設備及系統監督</td></tr>
+                  <tr><td><strong>醫品／法務</strong></td><td>品質稽核、合規檢討</td></tr>
+                  <tr class="highlight-row"><td>GripLife 整合商</td><td>技術維護、修復與版本回復</td></tr>
+                  <tr><td><strong>原廠供應商</strong></td><td>產品品質、保固及缺陷處理</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin:26px 0 12px;color:var(--navy-900);">投資驗收關卡（提案目標）</h3>
+        <div class="grid-5">
+          <div class="card card-mint" style="text-align:center;padding:18px 12px;">
+            <div class="kpi-value" style="font-size:1.7rem;">100%</div>
+            <div class="muted">決策紀錄完整率</div>
+          </div>
+          <div class="card card-mint" style="text-align:center;padding:18px 12px;">
+            <div class="kpi-value" style="font-size:1.7rem;">100%</div>
+            <div class="muted">重大事件結案率</div>
+          </div>
+          <div class="card card-mint" style="text-align:center;padding:18px 12px;">
+            <div class="kpi-value" style="font-size:1.7rem;">≥95%</div>
+            <div class="muted">黃燈準時覆核率</div>
+          </div>
+          <div class="card card-navy" style="text-align:center;padding:18px 12px;">
+            <div class="kpi-value" style="font-size:1.7rem;">0 件</div>
+            <div class="muted">嚴重裝置相關不良事件</div>
+          </div>
+          <div class="card card-mint" style="text-align:center;padding:18px 12px;">
+            <div class="kpi-value" style="font-size:1.7rem;">≤10 分</div>
+            <div class="muted">每週每人覆核工時</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 06 商業合作、通路與財務模型 (SLIDES 15–19 & 24–36) ==================== -->
+  <section id="sec-06" class="chapter-band alt deck-slide" data-deck-title="06 商業合作、互動財務試算與完整成本明細">
+    <div class="section-wrap">
+      <div class="slide-tag">06 商業合作、通路與財務可行性 <span class="slide-pill">Slides 15–19 & 附錄 24–36・互動試算</span></div>
+      <h2 class="section-title">商業模式、通路毛利與財務可行性全景</h2>
+      <p class="section-lead">整合正文與附錄共 18 頁商業及財務模型，可透過下方頁籤切換檢視定價、經銷回收計算機、訂閱與回本模擬器，以及逐項 BOM 與維運成本。</p>
+
+      <div class="tab-bar" data-tab-group="bizTabs">
+        <button type="button" class="tab-btn active" data-tab="biz-pricing">1. 產品階梯與訂閱權限</button>
+        <button type="button" class="tab-btn" data-tab="biz-dealer">2. 經銷毛利與回收試算</button>
+        <button type="button" class="tab-btn" data-tab="biz-finance">3. 營收、轉換與回本模擬器</button>
+        <button type="button" class="tab-btn" data-tab="biz-bom">4. 312.3萬投入、BOM 與維運明細</button>
+      </div>
+
+      <!-- TAB 1: Pricing & Subscription (Slides 15, 24, 25) -->
+      <div class="tab-panel active" id="tab-biz-pricing">
+        <div class="grid-3" id="slide-15">
+          <div class="card pricing-card">
+            <div class="slide-tag" style="margin-bottom:4px;">STANDARD</div>
+            <h3>標準款</h3>
+            <div class="price-num">NT$ 9,900</div>
+            <div style="color:var(--teal-700);font-weight:700;font-size:0.9rem;">基礎家庭使用</div>
+            <ul class="pricing-list">
+              <li>✓ 握力／捏握模組</li>
+              <li>✓ 基礎 App 練習紀錄</li>
+              <li>✓ 五語提醒與電量提示</li>
+            </ul>
+          </div>
+          <div class="card pricing-card featured">
+            <div class="slide-tag" style="margin-bottom:4px;">PRO・推薦主力方案</div>
+            <h3>進階款</h3>
+            <div class="price-num">NT$ 14,900</div>
+            <div style="color:var(--teal-700);font-weight:700;font-size:0.9rem;">最完整生活任務配置</div>
+            <ul class="pricing-list">
+              <li>✓ 三種生活功能模組（捏握、旋轉、餐具）</li>
+              <li>✓ 個人化 AI 趨勢與週報（待驗證）</li>
+              <li>✓ 遊戲化練習</li>
+            </ul>
+          </div>
+          <div class="card pricing-card">
+            <div class="slide-tag" style="margin-bottom:4px;">ELITE</div>
+            <h3>豪華旗艦版</h3>
+            <div class="price-num">NT$ 19,900</div>
+            <div style="color:var(--teal-700);font-weight:700;font-size:0.9rem;">照護與家庭整合</div>
+            <ul class="pricing-list">
+              <li>✓ 進階款全部功能</li>
+              <li>✓ 照護者遠端共享紀錄</li>
+              <li>✓ 額外配件與延長服務（建議 2 年）</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Slide 24 -->
+        <h3 style="margin:32px 0 12px;color:var(--navy-900);" id="slide-24">App 訂閱方案：前 3 個月免費，年度訂閱省 280 元 <span class="slide-pill">Slide 24</span></h3>
+        <div class="grid-3">
+          <div class="card card-mint">
+            <div class="kpi-label">新用戶體驗</div>
+            <div class="kpi-value">0 元 <span style="font-size:1rem;">/ 前 3 個月</span></div>
+            <p class="muted" style="margin:0;">依產品權限體驗進階功能；核心安全功能持續免費。</p>
+          </div>
+          <div class="card">
+            <div class="kpi-label">月訂閱</div>
+            <div class="kpi-value">90 元 <span style="font-size:1rem;">/ 每月</span></div>
+            <p class="muted" style="margin:0;">全年 12 個付費月共 1,080 元。</p>
+          </div>
+          <div class="card card-amber">
+            <div class="kpi-label">年度訂閱（省 25.9%）</div>
+            <div class="kpi-value" style="color:var(--navy-900);">800 元 <span style="font-size:1rem;">/ 12 付費月</span></div>
+            <p class="muted" style="margin:0;color:var(--navy-900);">年付省 280 元，平均每月約 66.7 元；不強制自動續約。</p>
+          </div>
+        </div>
+
+        <!-- Slide 25 -->
+        <h3 style="margin:28px 0 12px;color:var(--navy-900);" id="slide-25">安全功能免費，訂閱著重進階數據服務 <span class="slide-pill">Slide 25</span></h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>功能項目</th>
+                <th>未訂閱（安全核心不中斷）</th>
+                <th>訂閱（依商品權限與 AI 驗證開放）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>裝置連線、基本握力／心率趨勢</td><td><strong>保留</strong></td><td><strong>保留</strong></td></tr>
+              <tr><td>電量、安全與五語基本提醒</td><td><strong>保留</strong></td><td><strong>保留</strong></td></tr>
+              <tr><td>基礎離線練習紀錄</td><td><strong>保留</strong></td><td><strong>保留</strong></td></tr>
+              <tr class="highlight-row"><td>雲端長期紀錄</td><td>—</td><td>開放</td></tr>
+              <tr class="highlight-row"><td>個人化 AI 趨勢、週報</td><td>—</td><td>進階／旗艦</td></tr>
+              <tr class="highlight-row"><td>遊戲化進階功能</td><td>—</td><td>進階／旗艦</td></tr>
+              <tr class="highlight-row"><td>照護者遠端共享</td><td>—</td><td>旗艦</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="footnote">建議零售價為未稅情境；產品未上市。心率為趨勢參考，非診斷或急救；AI 不自行變更治療處方。年度訂閱自免費期結束後起算 12 個月，建議清楚揭露扣款日、續訂及取消方式。</p>
+      </div>
+
+      <!-- TAB 2: Dealer Margin & Payback Simulator (Slides 16, 17, 26, 27) -->
+      <div class="tab-panel" id="tab-biz-dealer">
+        <div class="grid-2" id="slide-16">
+          <div class="card">
+            <h3>單套通路利潤空間 <span class="slide-pill">Slide 16</span></h3>
+            <p class="muted">建議經銷進貨價與建議零售價（新台幣／套，未稅）</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>商品</th><th class="num">經銷進貨</th><th class="num">建議零售</th><th class="num">單套毛利</th><th class="num">毛利率</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>標準款</td><td class="num">6,600</td><td class="num">9,900</td><td class="num">3,300</td><td class="num">33.3%</td></tr>
+                  <tr class="highlight-row"><td>進階款</td><td class="num">9,900</td><td class="num">14,900</td><td class="num">5,000</td><td class="num">33.6%</td></tr>
+                  <tr><td>豪華旗艦版</td><td class="num">12,900</td><td class="num">19,900</td><td class="num">7,000</td><td class="num">35.2%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="muted" style="margin-top:12px;"><strong>33%–35% 商品毛利空間</strong>｜進階款主力配置，旗艦款提升客單價。</p>
+          </div>
+
+          <div class="card" id="slide-26">
+            <h3>30 套混搭首購配置 <span class="slide-pill">Slide 26</span></h3>
+            <p class="muted">建議首批配置：標準 12 套、進階 12 套、旗艦 6 套</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>品項</th><th class="num">數量</th><th class="num">進貨小計</th><th class="num">零售小計</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>標準款</td><td class="num">12 套</td><td class="num">79,200</td><td class="num">118,800</td></tr>
+                  <tr><td>進階款</td><td class="num">12 套</td><td class="num">118,800</td><td class="num">178,800</td></tr>
+                  <tr><td>旗艦版</td><td class="num">6 套</td><td class="num">77,400</td><td class="num">119,400</td></tr>
+                  <tr class="highlight-row"><td>總計（毛利率 34.0%）</td><td class="num">30 套</td><td class="num">275,400</td><td class="num">417,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="muted" style="margin-top:12px;">首批進貨 <strong>27.54 萬</strong> → 潛在零售 <strong>41.70 萬</strong> → 潛在毛利 <strong>14.16 萬</strong>。</p>
+          </div>
+        </div>
+
+        <!-- Interactive Payback Calculator (Slide 17) -->
+        <div class="card" style="margin-top:24px;" id="slide-17">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
+            <div>
+              <h3 style="margin:0;">互動經銷回收試算：賣出約 66% 即可回收首批進貨款 <span class="slide-pill">Slide 17</span></h3>
+              <div class="muted">拖動售出比例，即時計算零售收款與進貨成本（27.54 萬元）現金差額</div>
+            </div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="setSellThrough(50)">50%</button>
+              <button type="button" class="btn btn-amber btn-sm" onclick="setSellThrough(66)">66% 回收點</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="setSellThrough(70)">70%</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="setSellThrough(100)">100%</button>
+            </div>
+          </div>
+
+          <div class="slider-group" style="margin-bottom:18px;">
+            <label for="sliderSellThrough">首批 30 套平均加權售出比例 <strong id="valSellThrough">70%（約 21 套）</strong></label>
+            <input type="range" id="sliderSellThrough" min="0" max="100" step="1" value="70" />
+          </div>
+
+          <div class="grid-3">
+            <div class="card card-mint">
+              <div class="kpi-label">累積零售收款</div>
+              <div class="kpi-value" id="dealerRevVal">29.19 萬</div>
+              <div class="muted">按建議零售價 41.70 萬加權估算</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">首批進貨款（固定）</div>
+              <div class="kpi-value" style="color:var(--navy-900);">27.54 萬</div>
+              <div class="muted">30 套混搭批發進貨額</div>
+            </div>
+            <div class="card" id="dealerDeltaCard">
+              <div class="kpi-label">現金差額（零售 − 進貨）</div>
+              <div class="kpi-value" id="dealerDeltaVal">+1.65 萬</div>
+              <div class="muted" id="dealerDeltaNote">已回收首批進貨款後現金差額</div>
+            </div>
+          </div>
+
+          <div style="margin-top:20px;">
+            <svg id="dealerChartSvg" class="chart-svg" viewBox="0 0 720 220" role="img" aria-label="經銷進貨回收比較圖"></svg>
+          </div>
+        </div>
+
+        <!-- Slide 27 -->
+        <h3 style="margin:26px 0 12px;color:var(--navy-900);" id="slide-27">經銷合作三步驟：從小量試點逐步擴張 <span class="slide-pill">Slide 27</span></h3>
+        <div class="grid-3">
+          <div class="card">
+            <div class="phase-badge">01 試點合作</div>
+            <h3>30 套混搭首批</h3>
+            <p class="muted" style="margin:0;">依購買需求、教育與展示情境驗證銷售表現。</p>
+          </div>
+          <div class="card">
+            <div class="phase-badge">02 共同培訓</div>
+            <h3>體驗與售後支援</h3>
+            <p class="muted" style="margin:0;">規劃操作衛教、多語素材、故障處理與服務窗口。</p>
+          </div>
+          <div class="card card-mint">
+            <div class="phase-badge">03 以數據擴張</div>
+            <h3>依銷售成效追加</h3>
+            <p class="muted" style="margin:0;">追蹤轉換、退貨、客戶回饋及補貨，達標再擴店。</p>
+          </div>
+        </div>
+        <p class="footnote">提案價格，非正式報價；未稅、未扣經銷營運支出、折讓、運費與退貨。合作條件未簽約，須完成安全與法規驗證後方能正式上市銷售。</p>
+      </div>
+
+      <!-- TAB 3: Company Revenue, Subscription Sensitivity & Break-even Simulator (Slides 18, 28, 29, 30) -->
+      <div class="tab-panel" id="tab-biz-finance">
+        <div class="card" id="slide-18">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
+            <div>
+              <h3 style="margin:0;">互動財務與損益兩平模擬器 <span class="slide-pill">Slides 18, 28, 29, 30</span></h3>
+              <div class="muted">調整代理組數、付費轉換率與電子料件成本情境，即時運算毛營收、訂閱認列與硬體回本點</div>
+            </div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="setFinPreset(10, 60)">10 組起步</button>
+              <button type="button" class="btn btn-amber btn-sm" onclick="setFinPreset(23, 60)">23 組回本</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="setFinPreset(25, 60)">25 組拓展</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="setFinPreset(41, 60)">41 組 1.3 倍</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="setFinPreset(50, 60)">50 組規模化</button>
+            </div>
+          </div>
+
+          <div class="funnel-controls" style="margin-top:0;">
+            <div class="slider-group">
+              <label for="sliderGroups">代理商進貨組數（每組 30 套） <strong id="valGroups">50 組（1,500 套）</strong></label>
+              <input type="range" id="sliderGroups" min="5" max="60" step="1" value="50" />
+            </div>
+            <div class="slider-group">
+              <label for="sliderConv">App 訂閱付費轉換率（60%月付/40%年付） <strong id="valConv">60%</strong></label>
+              <input type="range" id="sliderConv" min="30" max="100" step="10" value="60" />
+            </div>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <span style="font-size:0.85rem;font-weight:700;">單套成本情境（Slide 33）</span>
+              <div style="display:flex;gap:6px;">
+                <button type="button" class="btn btn-primary btn-sm" id="btnCostBase">基本情境</button>
+                <button type="button" class="btn btn-outline btn-sm" id="btnCostCons">保守情境 (+PPG 250)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="card card-navy">
+              <div class="kpi-label">公司毛營收（硬體＋首年訂閱）</div>
+              <div class="kpi-value" id="finTotalRev">1,442.34 萬</div>
+              <div class="muted" id="finRevSplit">硬體 1,377.00 萬 + 訂閱 65.34 萬</div>
+            </div>
+            <div class="card card-mint">
+              <div class="kpi-label">首年訂閱認列 / 現金收入</div>
+              <div class="kpi-value" id="finSubRec">65.34 萬</div>
+              <div class="muted" id="finSubDetail">現金 72.54 萬｜完整年 87.12 萬</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">純硬體回本門檻（固定 312.3 萬）</div>
+              <div class="kpi-value" id="finBreakeven">23 組</div>
+              <div class="muted" id="finBreakevenDetail">690 套｜單組貢獻 14.10 萬</div>
+            </div>
+            <div class="card card-amber">
+              <div class="kpi-label">純硬體累積盈餘 / 成本倍數</div>
+              <div class="kpi-value" style="color:var(--navy-900);" id="finHwSurplus">+392.70 萬</div>
+              <div class="muted" id="finCostMultiple" style="color:var(--navy-900);">營收／總成本 = 1.40 倍</div>
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-top:22px;">
+            <div class="chart-card">
+              <strong style="display:block;margin-bottom:8px;">硬體與首年訂閱營收規模（10 / 25 / 50 組情境・萬元）</strong>
+              <svg id="revScaleSvg" class="chart-svg" viewBox="0 0 540 240"></svg>
+            </div>
+            <div class="chart-card" id="slide-29">
+              <strong style="display:block;margin-bottom:8px;">訂閱轉換率敏感度分析（依目前組數・萬元）</strong>
+              <svg id="convChartSvg" class="chart-svg" viewBox="0 0 540 240"></svg>
+            </div>
+          </div>
+
+          <!-- Slide 28 Table -->
+          <div class="sub-block" style="margin-top:28px;padding-top:24px;" id="slide-28">
+            <h3 style="margin:0 0 10px;color:var(--navy-900);">50 組啟用情境訂閱認列拆解（1,500 套全數啟用、60% 轉付、無流失） <span class="slide-pill">Slide 28</span></h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>項目（新台幣元）</th><th class="num">月付（60%）</th><th class="num">年付（40%）</th><th class="num">合計</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>付費人數</td><td class="num">540 人</td><td class="num">360 人</td><td class="num"><strong>900 人</strong></td></tr>
+                  <tr><td>首 12 個月單人認列</td><td class="num">810</td><td class="num">600</td><td class="num">—</td></tr>
+                  <tr class="highlight-row"><td>首 12 個月營收認列</td><td class="num">437,400</td><td class="num">216,000</td><td class="num">653,400（65.34 萬）</td></tr>
+                  <tr><td>首 12 個月現金收入</td><td class="num">437,400</td><td class="num">288,000</td><td class="num">725,400（72.54 萬）</td></tr>
+                  <tr><td>完整 12 個付費月年營收</td><td class="num">583,200</td><td class="num">288,000</td><td class="num">871,200（87.12 萬）</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="footnote">重點：年付 800 元在第 4 個月收現，首 12 個月僅認列 600 元，其餘 200 元對應後續服務。完整付費年平均毛收入為 NT$ 968／付費人年（60%×1,080＋40%×800）。Slide 30 純硬體 23 組（690 套）累積盈餘 12 萬、41 組（1,230 套）累積盈餘 265.8 萬（營收／總成本 ≥ 1.3 倍）。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: 312.3萬 Fixed Investment, BOM & Maintenance (Slides 19, 31–36) -->
+      <div class="tab-panel" id="tab-biz-bom">
+        <!-- Slide 19 -->
+        <div class="card" id="slide-19" style="margin-bottom:18px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+            <div>
+              <h3 style="margin:0;">固定投入 312.3 萬元如何組成 <span class="slide-pill">Slide 19</span></h3>
+              <div class="muted">試辦及 AI 157.916 萬元 ＋ 量產準備 154.384 萬元｜重點：先核准試辦 141.416 萬元，再審議 AI（16.5 萬元含 10% 預備金）</div>
+            </div>
+            <span class="chip chip-teal">總計 NT$ 3,123,000</span>
+          </div>
+          <div class="grid-2">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>原型及直接研發項目</th><th class="num">金額（元）</th></tr></thead>
+                <tbody>
+                  <tr><td>25 套原型 × 7,600</td><td class="num">190,000</td></tr>
+                  <tr><td>治具及硬體驗收</td><td class="num">65,000</td></tr>
+                  <tr><td>App／後台／BLE</td><td class="num">450,000</td></tr>
+                  <tr><td>條件式 AI 探索</td><td class="num">150,000</td></tr>
+                  <tr><td>五語錄製／驗收</td><td class="num">90,000</td></tr>
+                  <tr><td>PPG 校正及比對</td><td class="num">80,000</td></tr>
+                  <tr><td>初期伺服器／資安</td><td class="num">150,000</td></tr>
+                  <tr><td>法規準備</td><td class="num">100,000</td></tr>
+                  <tr><td>治療師／評估／試辦維護</td><td class="num">160,600</td></tr>
+                  <tr class="highlight-row"><td>直接成本小計</td><td class="num">1,435,600</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>預備金與量產準備</th><th class="num">金額（元）</th></tr></thead>
+                <tbody>
+                  <tr><td>預備金（直接成本 × 10%）</td><td class="num">143,560</td></tr>
+                  <tr class="highlight-row"><td>研發及試辦合計（含 AI）</td><td class="num">1,579,160</td></tr>
+                  <tr><td>工業設計與量產模具</td><td class="num">650,000</td></tr>
+                  <tr><td>額外驗證及法規準備</td><td class="num">550,000</td></tr>
+                  <tr><td>通路及初期營運準備</td><td class="num">343,840</td></tr>
+                  <tr class="highlight-row"><td>固定投入總計</td><td class="num">3,123,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <p class="footnote">提案重估；未包含完整醫材取證與未列新增營運費；試辦使用既有相容手機。</p>
+        </div>
+
+        <!-- Accordions for Slides 31–36 -->
+        <div class="accordion-item open" id="slide-31">
+          <button type="button" class="accordion-header">
+            <span>🔌 共用電子零件 BOM（目標 1,000 元／套）與 DigiKey 公開查價（Slide 31）</span>
+            <span>▾</span>
+          </button>
+          <div class="accordion-body">
+            <div class="grid-2" style="margin-top:14px;">
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>共用電子零件（量產目標）</th><th class="num">元／套</th></tr></thead>
+                  <tbody>
+                    <tr><td>MCU＋BLE 藍牙</td><td class="num">200</td></tr>
+                    <tr><td>握力感測器</td><td class="num">160</td></tr>
+                    <tr><td>PPG 光學感測</td><td class="num">150</td></tr>
+                    <tr><td>六軸 IMU</td><td class="num">110</td></tr>
+                    <tr><td>PCB、被動元件與接頭</td><td class="num">140</td></tr>
+                    <tr><td>充電式電池</td><td class="num">140</td></tr>
+                    <tr><td>電源與充電保護</td><td class="num">70</td></tr>
+                    <tr><td>LED 與按鍵</td><td class="num">30</td></tr>
+                    <tr class="highlight-row"><td>合計</td><td class="num">1,000</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="card card-amber">
+                <h3>公開元件價格查核（DigiKey 台灣・100 顆級距・2026/12）</h3>
+                <ul style="padding-left:18px;margin:10px 0;">
+                  <li><strong>nRF52832：</strong>約 131 元（MCU 預算 200 元 ✓ 充裕）</li>
+                  <li><strong>BMI270：</strong>約 116 元（IMU 預算 110 元 ≈ 接近）</li>
+                  <li><strong>MAX30102：</strong>約 393 元（目標 150 元偏樂觀 → <strong>保守情境改抓 400 元</strong>，每套加計 250 元）</li>
+                </ul>
+                <div class="muted">註：公開價格僅供交叉查核，非量產正式報價。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="slide-32">
+          <button type="button" class="accordion-header">
+            <span>🧩 機構與配件物料拆解＋三款單套變動成本核對（Slides 32–33）</span>
+            <span>▾</span>
+          </button>
+          <div class="accordion-body">
+            <div class="grid-2" style="margin-top:14px;">
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>機構與模組（元／套）</th><th class="num">標準款</th><th class="num">進階款</th><th class="num">旗艦版</th></tr></thead>
+                  <tbody>
+                    <tr><td>人體工學外殼</td><td class="num">300</td><td class="num">300</td><td class="num">300</td></tr>
+                    <tr><td>防滑矽膠</td><td class="num">150</td><td class="num">150</td><td class="num">150</td></tr>
+                    <tr><td>固定腕帶</td><td class="num">100</td><td class="num">100</td><td class="num">100</td></tr>
+                    <tr><td>充電收納底座</td><td class="num">180</td><td class="num">180</td><td class="num">180</td></tr>
+                    <tr><td>快拆與固定零件</td><td class="num">70</td><td class="num">70</td><td class="num">70</td></tr>
+                    <tr><td>捏握模組</td><td class="num">350</td><td class="num">350</td><td class="num">350</td></tr>
+                    <tr><td>旋轉模組</td><td class="num">—</td><td class="num">550</td><td class="num">550</td></tr>
+                    <tr><td>餐具模組</td><td class="num">—</td><td class="num">350</td><td class="num">350</td></tr>
+                    <tr><td>額外替換配件</td><td class="num">—</td><td class="num">—</td><td class="num">150</td></tr>
+                    <tr class="highlight-row"><td>機構小計</td><td class="num">1,150</td><td class="num">2,050</td><td class="num">2,200</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="table-wrap" id="slide-33">
+                <table>
+                  <thead><tr><th>單套變動成本彙總（元）</th><th class="num">標準款</th><th class="num">進階款</th><th class="num">旗艦版</th></tr></thead>
+                  <tbody>
+                    <tr><td>電子零件</td><td class="num">1,000</td><td class="num">1,000</td><td class="num">1,000</td></tr>
+                    <tr><td>機構與模組</td><td class="num">1,150</td><td class="num">2,050</td><td class="num">2,200</td></tr>
+                    <tr><td>組裝及品管</td><td class="num">500</td><td class="num">650</td><td class="num">650</td></tr>
+                    <tr><td>包裝物流</td><td class="num">250</td><td class="num">350</td><td class="num">350</td></tr>
+                    <tr><td>保固及服務</td><td class="num">600</td><td class="num">850</td><td class="num">1,400</td></tr>
+                    <tr class="highlight-row"><td>基本成本</td><td class="num">3,500</td><td class="num">4,900</td><td class="num">5,600</td></tr>
+                    <tr><td><strong>保守成本（+PPG 250）</strong></td><td class="num"><strong>3,750</strong></td><td class="num"><strong>5,150</strong></td><td class="num"><strong>5,850</strong></td></tr>
+                    <tr><td>批發價（維持不變）</td><td class="num">6,600</td><td class="num">9,900</td><td class="num">12,900</td></tr>
+                  </tbody>
+                </table>
+                <div class="muted" style="padding:10px 14px;">註：原型 7,600 元／套為試辦預算，與量產品變動成本分開，不得相加。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="slide-34">
+          <button type="button" class="accordion-header">
+            <span>💻 軟體 MVP、AI 與五語錄製共 69 萬元明細（Slide 34）</span>
+            <span>▾</span>
+          </button>
+          <div class="accordion-body">
+            <div class="grid-2" style="margin-top:14px;">
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>App／韌體／AI 開發（15 萬／人月）</th><th class="num">人月</th><th class="num">金額（元）</th></tr></thead>
+                  <tbody>
+                    <tr><td>手機 App 與介面</td><td class="num">1.2</td><td class="num">180,000</td></tr>
+                    <tr><td>雲端後台、資料庫、權限</td><td class="num">0.9</td><td class="num">135,000</td></tr>
+                    <tr><td>韌體及 BLE 通訊</td><td class="num">0.6</td><td class="num">90,000</td></tr>
+                    <tr><td>整合測試</td><td class="num">0.3</td><td class="num">45,000</td></tr>
+                    <tr class="highlight-row"><td>App 小計</td><td class="num">3.0</td><td class="num">450,000</td></tr>
+                    <tr><td>AI 資料處理及標註</td><td class="num">0.4</td><td class="num">60,000</td></tr>
+                    <tr><td>AI 特徵與模型開發</td><td class="num">0.35</td><td class="num">52,500</td></tr>
+                    <tr><td>AI 驗證與人工覆核</td><td class="num">0.25</td><td class="num">37,500</td></tr>
+                    <tr class="highlight-row"><td>AI 條件式 MVP 小計</td><td class="num">1.0</td><td class="num">150,000</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>五語錄製與驗收</th><th class="num">金額（元）</th></tr></thead>
+                  <tbody>
+                    <tr><td>國語</td><td class="num">12,000</td></tr>
+                    <tr><td>台語</td><td class="num">12,000</td></tr>
+                    <tr><td>英語</td><td class="num">12,000</td></tr>
+                    <tr><td>越南語</td><td class="num">12,000</td></tr>
+                    <tr><td>印尼語</td><td class="num">12,000</td></tr>
+                    <tr><td>整合與母語者驗收</td><td class="num">30,000</td></tr>
+                    <tr class="highlight-row"><td>五語合計</td><td class="num">90,000</td></tr>
+                    <tr class="highlight-row"><td>軟體直接開發總計</td><td class="num">690,000</td></tr>
+                  </tbody>
+                </table>
+                <div class="muted" style="padding:10px 14px;">共用一套 App、韌體及資料庫，以功能授權區隔三款，不重複開發。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="slide-35">
+          <button type="button" class="accordion-header">
+            <span>🛠️ 單套售後服務成本與平台每年 36 萬元固定維護費（Slides 35–36）</span>
+            <span>▾</span>
+          </button>
+          <div class="accordion-body">
+            <div class="grid-2" style="margin-top:14px;">
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>單套售後服務（已含於商品成本）</th><th class="num">標準款</th><th class="num">進階款</th><th class="num">旗艦版</th></tr></thead>
+                  <tbody>
+                    <tr><td>故障、退換及保固</td><td class="num">220</td><td class="num">260</td><td class="num">350</td></tr>
+                    <tr><td>客服及個別技術支援</td><td class="num">150</td><td class="num">200</td><td class="num">300</td></tr>
+                    <tr><td>售後檢查與服務</td><td class="num">80</td><td class="num">120</td><td class="num">200</td></tr>
+                    <tr><td>個別用戶雲端使用</td><td class="num">150</td><td class="num">270</td><td class="num">550</td></tr>
+                    <tr class="highlight-row"><td>合計（元／套）</td><td class="num">600</td><td class="num">850</td><td class="num">1,400</td></tr>
+                    <tr><td>建議服務期間</td><td class="num">1 年</td><td class="num">1 年</td><td class="num">2 年</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="table-wrap" id="slide-36">
+                <table>
+                  <thead><tr><th>共用平台固定維護（每年 36 萬）</th><th class="num">元／年</th></tr></thead>
+                  <tbody>
+                    <tr><td>App／韌體更新與問題修正</td><td class="num">180,000</td></tr>
+                    <tr><td>伺服器基本服務、備份及監控</td><td class="num">60,000</td></tr>
+                    <tr><td>資安維護更新</td><td class="num">60,000</td></tr>
+                    <tr><td>AI 效能監控與必要調整</td><td class="num">30,000</td></tr>
+                    <tr><td>五語音檔及內容更新</td><td class="num">30,000</td></tr>
+                    <tr class="highlight-row"><td>合計（平均每月 3 萬元）</td><td class="num">360,000</td></tr>
+                  </tbody>
+                </table>
+                <div class="muted" style="padding:10px 14px;">約 <strong>372 名付費會員</strong>（完整年平均 968 元毛收入，未扣通路費）即可覆蓋平台年維護費；與單套售後準備金不重複計算。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 07 評估計畫與風險 (SLIDES 20–21) ==================== -->
+  <section id="sec-07" class="chapter-band deck-slide" data-deck-title="07 六個月評估計畫與風險停損機制">
+    <div class="section-wrap">
+      <!-- Slide 20 -->
+      <div id="slide-20">
+        <div class="slide-tag">07 評估計畫 <span class="slide-pill">Slide 20・互動時程檢視</span></div>
+        <h2 class="section-title">六個月、20 位病人，先驗證安全可用</h2>
+        <p class="section-lead">安全與法規、倫理、工程驗收通過後才開始人體試辦。可點擊各階段檢視工作重點，或切換收案排程假設。</p>
+
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnSched6m">情境 A：20 人同時收案（6 個月 / 26 週）</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btnSched9m">情境 B：每月收約 7 人（全程約 9 個月）</button>
+        </div>
+
+        <div class="timeline-track" id="pilotTimeline">
+          <div class="timeline-phase active" data-phase="0">
+            <span class="phase-badge" id="pBadge0">1–4 週</span>
+            <h3 style="margin:6px 0;">需求、法規路徑</h3>
+            <p class="muted" style="margin:0;">確認醫材分類、個資保護、IRB 倫理審查與臨床評估流程。</p>
+          </div>
+          <div class="timeline-phase" data-phase="1">
+            <span class="phase-badge" id="pBadge1">5–10 週</span>
+            <h3 style="margin:6px 0;">原型、資安驗收</h3>
+            <p class="muted" style="margin:0;">完成 25 套試辦原型、PPG 比對、五語母語驗收與資安檢測。</p>
+          </div>
+          <div class="timeline-phase" data-phase="2">
+            <span class="phase-badge" id="pBadge2">11–22 週</span>
+            <h3 style="margin:6px 0;">20 人居家試辦</h3>
+            <p class="muted" style="margin:0;">12 週居家練習追蹤，驗證可用性、安全提示與治療師覆核工時。</p>
+          </div>
+          <div class="timeline-phase" data-phase="3">
+            <span class="phase-badge" id="pBadge3">23–26 週</span>
+            <h3 style="margin:6px 0;">分析及決策</h3>
+            <p class="muted" style="margin:0;">依驗收門檻檢討結果，決定是否進入 AI 審議及下一階段擴張。</p>
+          </div>
+        </div>
+
+        <h3 style="margin:26px 0 12px;color:var(--navy-900);">試辦驗收門檻（提案目標）</h3>
+        <div class="grid-4">
+          <div class="card card-mint" style="text-align:center;">
+            <div class="kpi-value">≥80%</div>
+            <div class="muted">完成 12 週評估</div>
+          </div>
+          <div class="card card-mint" style="text-align:center;">
+            <div class="kpi-value">≥70%</div>
+            <div class="muted">有效練習日比例</div>
+          </div>
+          <div class="card card-mint" style="text-align:center;">
+            <div class="kpi-value">≥90%</div>
+            <div class="muted">有效感測回合</div>
+          </div>
+          <div class="card card-navy" style="text-align:center;">
+            <div class="kpi-value">≤10 分</div>
+            <div class="muted">治療師每週每人工時</div>
+          </div>
+        </div>
+        <p class="footnote">研究方向參考 Cramer et al. (2019), JAMA Neurology, 124 人 RCT；非 GripLife 療效證據。功能量表與生活任務另行評估，嚴重裝置相關不良事件應為 0。</p>
+      </div>
+
+      <!-- Slide 21 -->
+      <div id="slide-21" class="sub-block">
+        <div class="slide-tag">07 評估計畫 <span class="slide-pill">Slide 21</span></div>
+        <h2 class="section-title">四個關鍵風險，各有停損條件</h2>
+        <p class="section-lead">復健科主導，治療師、資訊、生醫、醫品與法遵共同執行</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:20%;">核心問題</th>
+                <th style="width:42%;">驗證與控管作法</th>
+                <th style="width:38%;">明確停損條件</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>真的有用嗎？</strong></td>
+                <td>功能量表及生活任務；通過後再做對照研究</td>
+                <td>完成率或練習日未達門檻，<strong>不擴大</strong></td>
+              </tr>
+              <tr>
+                <td><strong>安全嗎？</strong></td>
+                <td>PPG 比對、五語驗收、不適即停</td>
+                <td>重大事故或規則失效<strong>立即停用</strong></td>
+              </tr>
+              <tr>
+                <td><strong>合規嗎？</strong></td>
+                <td>先確認醫材分類及上市規範</td>
+                <td>未取得必要資格<strong>不銷售</strong></td>
+              </tr>
+              <tr>
+                <td><strong>資料會外流嗎？</strong></td>
+                <td>同意、加密、假名化、權限與稽核</td>
+                <td>重大個資事件<strong>停用並檢討</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid-3" style="margin-top:20px;">
+          <div class="card card-amber">
+            <strong style="color:#8a5600;">⏸️ 個案暫停紅線</strong>
+            <p style="margin:6px 0 0;">疼痛 ≥ 4 分或較基準增加 2 分立即暫停練習並聯繫評估。</p>
+          </div>
+          <div class="card card-rose">
+            <strong style="color:var(--rose-600);">🛑 停用 AI 建議</strong>
+            <p style="margin:6px 0 0;">AI 建議與治療師判定一致率 <strong>&lt; 70%</strong> 即停用 AI 模組。</p>
+          </div>
+          <div class="card card-rose">
+            <strong style="color:var(--rose-600);">🚨 系統緊急停用通報</strong>
+            <p style="margin:6px 0 0;">發生重大事故、個資事件或規則失效，立即停用並啟動通報。</p>
+          </div>
+        </div>
+        <p class="footnote">研究限制聲明：20 人、無對照組，只能驗證可行與安全，不能證明療效。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 08 合作邀請與來源 (SLIDES 22–23) ==================== -->
+  <section id="sec-08" class="chapter-band dark deck-slide" data-deck-title="08 合作邀請、研究來源與聲明">
+    <div class="section-wrap">
+      <!-- Slide 22 -->
+      <div id="slide-22">
+        <div class="slide-tag">08 合作邀請 <span class="slide-pill">Slide 22</span></div>
+        <h2 class="section-title">邀請合作夥伴，共同驗證再擴張</h2>
+        <p class="section-lead">以小量市場測試與臨床試辦取得證據，再討論正式商業合作</p>
+
+        <div class="grid-3">
+          <div class="card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.16);color:#fff;">
+            <div style="color:var(--amber-500);font-weight:800;font-size:0.86rem;">經銷商合作</div>
+            <div class="kpi-value" style="color:#fff;">30 套</div>
+            <p style="color:#c5dde2;margin:0;">通過驗證後啟動混搭首批（標準 12 / 進階 12 / 旗艦 6）。</p>
+          </div>
+          <div class="card" style="background:rgba(0,122,112,0.28);border-color:var(--teal-500);color:#fff;">
+            <div style="color:var(--amber-500);font-weight:800;font-size:0.86rem;">醫療機構合作</div>
+            <div class="kpi-value" style="color:#fff;">20 位</div>
+            <p style="color:#d6eee9;margin:0;">六個月試辦，驗證居家安全、可用性與治療師覆核流程。</p>
+          </div>
+          <div class="card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.16);color:#fff;">
+            <div style="color:var(--amber-500);font-weight:800;font-size:0.86rem;">投資合作</div>
+            <div class="kpi-value" style="color:#fff;">分階段</div>
+            <p style="color:#c5dde2;margin:0;">依里程碑與臨床／市場試辦結果評估後續投入。</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:28px;background:linear-gradient(135deg,#007a70,#0d4f52);border:none;color:#fff;text-align:center;padding:34px 24px;">
+          <div style="font-size:clamp(1.45rem,2.6vw,2.1rem);font-weight:900;margin-bottom:10px;">從一次握緊，到重拾生活自主</div>
+          <div style="font-size:1.08rem;color:#fce4ba;font-weight:700;">請院方核定首期試辦 141.416 萬元；AI 16.5 萬元達標後再審</div>
+        </div>
+        <p class="footnote">產品尚未上市。投資金額、估值、股權、經銷分潤待驗證與正式洽談。</p>
+      </div>
+
+      <!-- Slide 23 -->
+      <div id="slide-23" class="sub-block" style="border-top-color:rgba(255,255,255,0.16);">
+        <div class="slide-tag">附錄 主要來源 <span class="slide-pill">Slide 23</span></div>
+        <h2 class="section-title">研究依據、資料來源與提案聲明</h2>
+        <p class="section-lead">三份小組提案整合（2026 年 12 月）</p>
+
+        <div class="grid-2">
+          <div class="card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.14);color:#e3f1f3;">
+            <h3 style="color:var(--amber-500);">臨床與行為研究</h3>
+            <ul style="padding-left:18px;margin:10px 0 0;line-height:1.8;">
+              <li>Cramer et al. (2019), <em>JAMA Neurology</em>. DOI: 10.1001/jamaneurol.2019.1604</li>
+              <li>Patel et al. (2019), <em>JAMA Internal Medicine</em>. DOI: 10.1001/jamainternmed.2019.3505</li>
+              <li>實施意圖系統性回顧（Implementation Intentions）, PMID: 31923898</li>
+              <li>三份小組提案資料，2026 年 12 月</li>
+            </ul>
+          </div>
+          <div class="card" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.14);color:#e3f1f3;">
+            <h3 style="color:var(--amber-500);">市場、技術與法規聲明</h3>
+            <ul style="padding-left:18px;margin:10px 0 0;line-height:1.8;">
+              <li>原投資提案引述：聯合報（2026/10/28）、衛福部（2026/7/1）、GripAble、Imperial College London、REHADAT／EASTIN。</li>
+              <li>醫療器材分類與個資、研究倫理依主管機關與院方確認。</li>
+              <li>圖片、App 與影片為概念示意；AI 協助整合。</li>
+              <li>產品未上市；價格、營收、轉換率、試辦指標與市場估計均非實測或保證。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 36-Slide Quick Index Drawer -->
+  <div class="drawer-backdrop" id="indexDrawer" aria-hidden="true">
+    <div class="drawer-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h3 style="margin:0;color:var(--navy-900);">原 PPTX 36 頁對照索引</h3>
+        <button type="button" class="btn btn-outline btn-sm" id="btnCloseIndex">關閉 ✕</button>
+      </div>
+      <p class="muted" style="margin-top:0;">點擊任一頁次即可快速跳轉至對應區塊與頁籤。</p>
+      <div id="slideIndexList"></div>
+    </div>
+  </div>
+
+  <!-- Deck Mode Controls -->
+  <div class="deck-controls" id="deckControls">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button type="button" class="btn btn-outline btn-sm" id="btnExitDeck" style="background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.25);">✕ 離開簡報模式 (ESC)</button>
+      <span class="deck-counter" id="deckTitleDisplay">封面｜GripLife AI Sense</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <span class="deck-counter" id="deckCounter">1 / 9</span>
+      <button type="button" class="btn btn-outline btn-sm" id="btnPrevSlide" style="background:rgba(255,255,255,0.12);color:#fff;border:none;">← 上一章</button>
+      <button type="button" class="btn btn-amber btn-sm" id="btnNextSlide">下一章 →</button>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
